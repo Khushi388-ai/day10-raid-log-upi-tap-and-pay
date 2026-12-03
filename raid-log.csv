@@ -1,0 +1,14 @@
+﻿ID,Type,Title,Description,Likelihood,Impact,Priority,Owner,Next action,Due week,Status
+R1,Risk,Phone cannot tap,"If a customer's phone has no NFC or NFC is off, then the tap will not work, resulting in longer queues and low adoption.",High,Medium,High,Product Manager,"Check NFC support, guide the user to turn it on, and keep QR as a fallback.",2,Open
+R2,Risk,Misuse without a PIN,"If someone gets hold of an unlocked phone, then they could pay without a PIN, resulting in money loss, disputes and loss of trust.",Medium,High,High,Fraud Risk Manager,"Set transaction alerts and risk checks, and give users a quick way to turn tap off.",3,Open
+R3,Risk,Unclear payment status,"If the connection drops during a tap, then the payment status may be unclear, resulting in double payments or disputes at the counter.",Medium,High,High,Engineering Lead,"Add status re-check, duplicate protection and a clear ""pending"" message.",3,Open
+R4,Risk,Compliance gap,"If the flow does not meet NPCI or RBI rules, then approval may be delayed, resulting in a missed launch date.",Low,High,Medium,Compliance Lead,Map every rule to a requirement and review it before development ends.,2,Open
+A1,Assumption,Shops are ready,"Most pilot shops have, or will get, POS machines that accept UPI Tap & Pay.",,,High,Merchant Partnerships Manager,Audit the machines in every pilot shop.,2,Open
+A2,Assumption,Customers will trust it,"Customers will be comfortable paying up to ₹5,000 without a PIN.",,,Medium,UX Research Lead,Interview users and test the safety messages.,3,Open
+A3,Assumption,Support can cope,The current support team can handle tap-related queries after training.,,,Medium,Customer Support Lead,Estimate query volume and plan training.,4,Open
+I1,Issue,Tap not detected,"On some test phones, the POS machine does not detect the tap. (Simulated)",,,High,QA Lead,"Log phone models and POS types, then reproduce with engineering.",1,Working
+I2,Issue,NFC setting is hard to find,Some test users do not know how to turn NFC on. (Simulated),,,Medium,Product Designer,Add a short guide with a direct link to the setting.,2,Open
+I3,Issue,Error message is unclear,"A failed tap shows ""Something went wrong"" with no next step. (Simulated)",,,Medium,Product Manager,Write messages that explain the reason and offer QR payment.,2,Open
+D1,Dependency,NPCI certification,The app needs the required NPCI approval before the pilot.,,,High,Compliance Lead,Confirm the checklist and submission date.,3,Waiting
+D2,Dependency,Bank readiness,Banks must be ready to approve tap payments.,,,High,Bank Partnerships Manager,Confirm pilot banks and schedule joint testing.,4,Waiting
+D3,Dependency,POS software update,POS providers must enable UPI Tap & Pay on their machines.,,,High,Merchant Partnerships Manager,Get a rollout date from each provider.,4,Waiting
